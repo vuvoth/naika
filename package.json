@@ -1,0 +1,23 @@
+{
+  "name": "naika",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "packageManager": "pnpm@10.12.1",
+  "dependencies": {
+    "@ika.xyz/sdk": "^0.1.1",
+    "@mysten/bcs": "^1.8.0",
+    "@mysten/sui": "^1.38.0",
+    "@noble/hashes": "^2.0.1",
+    "@scure/bip39": "^2.0.0",
+    "bech32": "^2.0.0",
+    "dotenv": "^17.2.3"
+  }
+}
